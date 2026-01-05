@@ -1,0 +1,10 @@
+{
+  "version": { "license": "European Union Public Licence" },
+  "categories": { "firefox": ["feeds-news-blogging", "games-entertainment"] },
+  "summary": {
+    "en-US": "Replace multiple words in websites to make reading more fun.",
+    "es-ES": "Resmplaza palabras en una página web para hacer su lectura más entretenida",
+    "ca": "Substituiex paraules a una pàgina web per una lectura més divertida"
+  },
+  "requires_payment": false
+}

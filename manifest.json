@@ -1,0 +1,50 @@
+{
+  "manifest_version": 2,
+  "name": "WordReplace",
+  "short_name": "WordReplace",
+  "description": "Replace multiple words in websites to make reading more fun.",
+  "version": "1.1",
+  "author": "LluísE",
+  "homepage_url": "https://kitsune.cat",
+
+  "icons": {
+    "48": "icons/logo48.png",
+    "96": "icons/logo96.png"
+  },
+
+  "permissions": [
+    "activeTab",
+    "storage"
+  ],
+
+  "incognito": "spanning",
+
+  "browser_action": {
+    "default_icon": "icons/logo32.png",
+    "default_title": "WordReplace",
+    "default_popup": "html/popup.html"
+  },
+
+  "options_ui": {
+    "page": "/html/options.html",
+    "open_in_tab": true
+  },
+
+  "content_scripts": [{
+    "matches": ["<all_urls>"],
+    "run_at": "document_end",
+    "js": ["js/memory.js", "js/apply_wordlist.js"]
+  }],
+
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "{78b2f864-7746-4931-b7fc-6e32adf01d4e}",
+      "strict_min_version": "58.0",
+      "data_collection_permissions": {
+        "required": [
+          "none"
+        ]
+      }
+    }
+  }
+}

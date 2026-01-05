@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html>
+
+  <head>
+    <meta charset="utf-8">
+    <title>
+      Word Replace options
+    </title>
+    <link rel="stylesheet" href="/css/main.css"/>
+    <link rel="stylesheet" href="/css/options.css"/>
+  </head>
+
+  <body>
+
+    <!-- POPUP -->
+    <div class="popup" id="popup">
+      <table class="popup_layout">
+        <tr>
+          <td class="popup_msg" id="popup_msg" colspan="2">
+            Are you amazing?
+          </td>
+        </tr>
+        <tr>
+          <td style="width: 50%">
+            <div class="popup_button" id="popup_button_1">
+              Yes
+            </div>
+          </td>
+          <td>
+            <div class="popup_button" id="popup_button_2">
+              Hech yeah
+            </div>
+          </td>
+        </tr>
+      </table>
+    </div>
+    <div class="popup_background" id="popup_background"></div>
+
+    <!-- LAYOUT -->
+    <table cellspacing="0" cellpadding="0" class="screen">
+      <tr>
+        <td colspan="2">
+          <table cellspacing="0" cellpadding="0">
+            <tr>
+              <td class="button_cont">
+                <div class="button" id="button_save">
+                  <img class="icon" src="/icons/save.svg">
+                  Save
+                </div>
+              </td>
+              <td class="button_cont">
+                <div class="button" id="button_new">
+                  <img class="icon" src="/icons/add.svg">
+                  New
+                </div>
+              </td>
+              <td class="button_cont">
+                <div class="button" id="button_delete">
+                  <img class="icon" src="/icons/delete.svg">
+                  Delete
+                </div>
+              </td>
+              <td class="button_cont">
+                <div class="button" id="button_options">
+                  <img class="icon" src="/icons/settings.svg">
+                  Options
+                </div>
+              </td>
+              <td class="button_cont">
+                <div class="button" id="button_about">
+                  <img class="icon" src="/icons/about.svg">
+                  About
+                </div>
+              </td>
+              <td class="app_name">
+                Word Replace
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+      <tr>
+        <td class="sidebar">
+          
+          <div class="list">
+            <div class="button">I'm loading...</div>
+          </div>
+          
+        </td>
+        <td class="content_frame">
+          
+          <table class="content_list" cellspacing="0" cellpadding="0">
+            <tr>
+              <td>
+                <input id="category" class="category" placeholder="Category name" value="About" autocomplete="off"/>
+              </td>
+            </tr>
+            <tr>
+              <td class="editor_cont">
+
+                <!-- EDITING -->
+                <textarea id="editor" placeholder='"Regexp": "Replacement"'></textarea>
+
+                <!-- ADVANCED -->
+                <div id="advanced" class="advanced">
+                  <div style="width: 320px">
+                    <div class="clickable advanced_button" id="button_export">
+                      <img src="/icons/export.svg" class="icon"> Export lists
+                    </div>
+                    <label for="import_file">
+                      <div class="clickable advanced_button" id="button_import">
+                        <img src="/icons/import.svg" class="icon"> Import lists
+                      </div>
+                    </label>
+                    <input type="file" accept=".json" id="import_file" class="hideme">
+                    <div class="clickable advanced_button" id="button_reset">
+                      <img src="/icons/reset.svg" class="icon"> Reset memory
+                    </div>
+                  </div>
+                </div>
+
+                <!-- ABOUT -->
+                <div id="about" class="about">
+                  <center>
+                    <table class="about">
+                      <tr><td colspan="3">
+                          <br>
+                          <div class="about_title">Word Replace</div>
+                          <div class="about_subtitle">An addon that replaces words</div>
+                          <br>
+                          <div class="about_description">
+                            With this extension, you can substitude any text with some other text, just brilliant. Moreover, you can have multiple lists and easily enable or disable them, as well as applying one whenever you wish (just click the name instead of the switch). Finally, the creator of this message is still looking for a better name for this program, please contact him back if you have a better idea.
+                          </div>
+                          <br>
+                      </td></tr>
+                      <tr><td>
+                          Version:
+                        </td><td>
+                          1.1
+                      </td></tr>
+                      <tr><td>
+                          Created by:
+                        </td><td>
+                          LluísE
+                      </td></tr>
+                      <tr><td>
+                          Website:
+                        </td><td>
+                          <a href="https://kitsune.cat" target="_blank">
+                            https://kitsune.cat
+                          </a>
+                      </td></tr>
+                      <tr><td>
+                          Source code:
+                        </td><td>
+                          <a href="https://github.com/lluises/wordreplace" target="_blank">
+                            https://github.com/lluises/wordreplace
+                          </a>
+                        </td><td>
+                          <img src="/icons/source.svg" class="icon">
+                          (License:
+                          <a href="/licence.html" target="_blank">EUPL-1.2-or-later</a>)
+                      </td></tr>
+                      <tr><td>
+                          Icons by:
+                        </td><td>
+                          <a href="http://snipicons.com" target="_blank">Snipicons</a>
+                          (<a href="http://web.archive.org/web/20170217033805/http://snipicons.com/" target="_blank">Archive</a>)
+                        </td><td>
+                          <img src="/icons/snipicons.svg" class="icon">
+                          (License:
+                          <a href="https://creativecommons.org/licenses/by-nd/4.0/" target="_blank">CC BY-ND 4.0</a>)
+                      </td></tr>
+                      <tr><td>
+                          Logo by:
+                        </td><td>
+                          <a href="http://tango-project.org/" target="_blank">
+                            Tango
+                          </a>
+                        </td><td>
+                          <img src="/icons/logo.svg" class="icon">
+                          (License:
+                          <a href="http://creativecommons.org/licenses/by-nc/3.0/nl/deed.en_GB" target="_blank">CC BY-NC 3.0 NL</a>)
+                      </td></tr>
+                      <tr><td colspan="3" style="text-align: center">
+                          <br>
+                      </td></tr>
+                      <tr><td colspan="1">
+                          Privacy policy:
+                        </td><td colspan="2">
+                          This program does not send any data outside this computer.
+                          <br>
+                          There is no telemetry, no analytics, no ads, no dependency on random servers. Enjoy your computing as you please.
+                      </td></tr>
+                      <tr><td colspan="3" style="text-align: center">
+                          <br>
+                          <img src="/icons/xkcd_substitutions.png" class="fitme">
+                          <br>
+                          <a href="https://xkcd.com/1288/" target="_blank">XKCD</a>
+                          -
+                          (<a href="https://creativecommons.org/licenses/by-nc/2.5/" target="_blank">CC BY-NC 2.5</a>)
+                          <br>
+                          <br>
+                          <div class="licence_title">Licence (<a href="https://joinup.ec.europa.eu/collection/eupl/eupl-text-eupl-12" target="_blank">Other languages</a>)</div>
+                          <iframe src="/licence.html" class="licence">o.O</iframe>
+                          <br>
+                      </td></tr>
+                    </table>
+                    <br>
+                    <div style="height:52px; color: transparent">
+                      Not an easteregg, is it?
+                    </div>
+                  </center>
+                </div>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+
+    <!-- JAVASCRIPT -->
+    <script src="/js/wordlist_parser.js"></script>
+    <script src="/js/memory.js"></script>
+    <script src="/js/defaults.js"></script>
+    <script src="/js/options.js"></script>
+
+  </body>
+
+</html>

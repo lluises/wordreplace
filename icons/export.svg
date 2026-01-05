@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Creator: CorelDRAW X6 -->
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="100%" height="100%" version="1.1" style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd" viewBox="0 0 500 500" xmlns:xlink="http://www.w3.org/1999/xlink">
+ <defs>
+  <style type="text/css">
+   <![CDATA[
+    .str0 {stroke:#303030;stroke-width:10;stroke-linejoin:round}
+    .fil5 {fill:none;fill-rule:nonzero}
+    .fil3 {fill:#0078C8;fill-rule:nonzero}
+    .fil2 {fill:#0099FF;fill-rule:nonzero}
+    .fil1 {fill:#17A2FF;fill-rule:nonzero}
+    .fil4 {fill:#303030;fill-rule:nonzero}
+    .fil0 {fill:#74C7FF;fill-rule:nonzero}
+   ]]>
+  </style>
+ </defs>
+ <g id="Layer_x0020_1">
+  <metadata id="CorelCorpID_0Corel-Layer"/>
+  <polygon class="fil0" points="420,50 80,50 20,159 480,159 "/>
+  <polygon class="fil1" points="20,159 20,450 480,450 480,159 "/>
+  <polygon class="fil2" points="285,51 215,51 210,159 290,159 "/>
+  <polygon class="fil3" points="290,245 290,159 210,159 210,245 "/>
+  <path class="fil4" d="M337 381l23 0 0 -46 13 0 -25 -34 -25 34 14 0 0 46zm58 0l24 0 0 -46 13 0 -25 -34 -25 34 13 0 0 46zm-76 13l0 9 118 0 0 -9 -118 0z"/>
+  <polygon class="fil5 str0" points="420,50 80,50 20,159 480,159 "/>
+  <polygon class="fil5 str0" points="20,159 20,450 480,450 480,159 "/>
+ </g>
+</svg>

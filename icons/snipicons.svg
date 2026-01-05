@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Creator: CorelDRAW X6 -->
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="100%" height="100%" version="1.1" style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd" viewBox="0 0 500 500" xmlns:xlink="http://www.w3.org/1999/xlink">
+ <defs>
+  <style type="text/css">
+   <![CDATA[
+    .fil4 {fill:none}
+    .fil5 {fill:#303030}
+    .fil7 {fill:#A4A4A4}
+    .fil8 {fill:#BEBEBE}
+    .fil11 {fill:#C82800}
+    .fil6 {fill:#D8D8D8}
+    .fil3 {fill:#EDEDED}
+    .fil16 {fill:url(#id0)}
+    .fil12 {fill:url(#id1)}
+    .fil10 {fill:url(#id2)}
+    .fil9 {fill:url(#id3)}
+    .fil1 {fill:url(#id4)}
+    .fil0 {fill:url(#id5)}
+    .fil13 {fill:url(#id6)}
+    .fil15 {fill:url(#id7)}
+    .fil14 {fill:url(#id8)}
+    .fil2 {fill:url(#id9)}
+   ]]>
+  </style>
+  <linearGradient id="id0" gradientUnits="userSpaceOnUse" x1="363.828" y1="82.928" x2="418.768" y2="137.87">
+   <stop offset="0" style="stop-color:#383838"/>
+   <stop offset="0.658824" style="stop-color:#606060"/>
+   <stop offset="1" style="stop-color:#303030"/>
+  </linearGradient>
+  <linearGradient id="id1" gradientUnits="userSpaceOnUse" x1="404.564" y1="38.552" x2="461.45" y2="95.438">
+   <stop offset="0" style="stop-color:#ED2F00"/>
+   <stop offset="0.25098" style="stop-color:#FFA28B"/>
+   <stop offset="0.701961" style="stop-color:#C82800"/>
+   <stop offset="1" style="stop-color:#FF3300"/>
+  </linearGradient>
+  <linearGradient id="id2" gradientUnits="userSpaceOnUse" x1="376.409" y1="66.356" x2="433.797" y2="123.744">
+   <stop offset="0" style="stop-color:#A4A4A4"/>
+   <stop offset="0.4" style="stop-color:#686868"/>
+   <stop offset="0.639216" style="stop-color:#F2F2F2"/>
+   <stop offset="1" style="stop-color:#B1B1B1"/>
+  </linearGradient>
+  <linearGradient id="id3" gradientUnits="userSpaceOnUse" x1="393.145" y1="50.417" x2="449.736" y2="107.008">
+   <stop offset="0" style="stop-color:#D8D8D8"/>
+   <stop offset="0.258824" style="stop-color:#E5E5E5"/>
+   <stop offset="0.658824" style="stop-color:#8A8A8A"/>
+   <stop offset="1" style="stop-color:#CBCBCB"/>
+  </linearGradient>
+  <linearGradient id="id4" gradientUnits="userSpaceOnUse" x1="359.55" y1="387.347" x2="392.256" y2="354.643">
+   <stop offset="0" style="stop-color:#8A8A8A"/>
+   <stop offset="0.211765" style="stop-color:#BEBEBE"/>
+   <stop offset="0.45098" style="stop-color:#D8D8D8"/>
+   <stop offset="0.639216" style="stop-color:#F2F2F2"/>
+   <stop offset="0.839216" style="stop-color:#B1B1B1"/>
+   <stop offset="1" style="stop-color:#8A8A8A"/>
+  </linearGradient>
+  <linearGradient id="id5" gradientUnits="userSpaceOnUse" x1="254.32" y1="207.703" x2="212.61" y2="249.413">
+   <stop offset="0" style="stop-color:#0081D8"/>
+   <stop offset="0.321569" style="stop-color:#4EB7FF"/>
+   <stop offset="0.65098" style="stop-color:#008DEB"/>
+   <stop offset="1" style="stop-color:#006AB1"/>
+  </linearGradient>
+  <linearGradient id="id6" gradientUnits="userSpaceOnUse" x1="106.988" y1="417.473" x2="82.472" y2="392.957">
+   <stop offset="0" style="stop-color:#17A2FF"/>
+   <stop offset="1" style="stop-color:#008EED"/>
+  </linearGradient>
+  <linearGradient id="id7" gradientUnits="userSpaceOnUse" x1="84.328" y1="397.074" x2="60.284" y2="373.03">
+   <stop offset="0" style="stop-color:#5DBEFF"/>
+   <stop offset="1" style="stop-color:#17A2FF"/>
+  </linearGradient>
+  <linearGradient id="id8" gradientUnits="userSpaceOnUse" x1="101.002" y1="417.127" x2="125.182" y2="441.307">
+   <stop offset="0" style="stop-color:#0062A4"/>
+   <stop offset="1" style="stop-color:#008EED"/>
+  </linearGradient>
+  <radialGradient id="id9" gradientUnits="objectBoundingBox" cx="48.9995%" cy="33.9994%" r="37.0006%" fx="48.9995%" fy="33.9994%">
+   <stop offset="0" style="stop-color:#707070"/>
+   <stop offset="1" style="stop-color:#303030"/>
+  </radialGradient>
+ </defs>
+ <g id="Layer_x0020_1">
+  <metadata id="CorelCorpID_0Corel-Layer"/>
+  <g id="_1820471664">
+   <path class="fil0" d="M56 24c-22,-13 -40,5 -27,27 70,91 160,195 256,275l46 -46c-80,-96 -184,-186 -275,-256z"/>
+   <path class="fil1" d="M285 326c26,22 52,41 78,58 4,3 8,6 11,3 6,-6 12,-12 18,-18 3,-3 0,-7 -3,-11 -17,-26 -36,-52 -58,-78l-46 46z"/>
+   <path class="fil2" d="M392 369c23,-3 51,10 62,20 37,36 13,91 13,91 -35,-44 -93,13 -93,-93l18 -18z"/>
+   <path class="fil3" d="M453 429c-16,-19 -29,-6 -40,-41 28,4 37,21 40,41z"/>
+   <line class="fil4" x1="341" y1="294" x2="299" y2="336"/>
+  </g>
+  <g id="_1820474960">
+   <path class="fil5" d="M34 454l-5 14c0,1 0,2 1,2 0,1 1,1 2,1l14 -5 -12 -12z"/>
+   <path class="fil6" d="M56 391l21 4 -41 63c0,1 -1,2 -2,1 -1,0 -2,-1 -1,-2l23 -66z"/>
+   <path class="fil7" d="M109 444l-4 -21 -63 41c-1,0 -2,1 -1,2 0,1 1,2 2,1l66 -23z"/>
+   <path class="fil8" d="M42 464c21,-14 42,-27 63,-41l-28 -28c-14,21 -27,42 -41,63 0,1 -1,3 1,4 2,2 3,3 5,2z"/>
+   <polygon class="fil9" points="365,79 421,135 453,103 397,47 "/>
+   <path class="fil10" d="M375 69l56 56 2 -2 -56 -56 -2 2zm4 -5l57 57 2 -3 -56 -56 -3 2zm5 -4l56 56 3 -3 -56 -56 -3 3z"/>
+   <path class="fil11" d="M429 33l38 38c5,5 5,13 0,18l-5 5 -56 -56 5 -5c5,-5 13,-5 18,0z"/>
+   <path class="fil12" d="M425 38l37 37c5,5 5,14 0,19l-9 9 -56 -56 8 -9c6,-5 15,-5 20,0z"/>
+   <path class="fil13" d="M401 127l-28 -28 -296 296c-8,8 -8,21 0,28l0 0c7,8 20,8 28,0l296 -296z"/>
+   <path class="fil14" d="M401 127l14 14 -296 297c-8,7 -17,10 -21,6l0 0c-4,-4 -1,-13 7,-21l296 -296z"/>
+   <path class="fil15" d="M359 85l14 14 -296 296c-8,8 -17,11 -21,7l0 0c-4,-4 -1,-13 6,-21l297 -296z"/>
+   <polygon class="fil16" points="365,79 421,135 415,141 359,85 "/>
+  </g>
+ </g>
+</svg>
